@@ -1,0 +1,36 @@
+anyio==4.16.0
+asgiref==3.10.0
+attrs==25.4.0
+certifi==2023.5.7
+charset-normalizer==3.1.0
+colorama==0.4.6
+-e git+https://github.com/triplet12/currency_converter.git@9e3060039c70fabbe41b127b9553c0fa750873d8#egg=currency_converter
+decorators-kit @ git+https://github.com/triplet12/decorators_kit@1fa92e7f19a7ade3cc70c5b024ad2ff7eaeb5f2f
+Django==3.2.16
+flake8==5.0.4
+flake8-docstrings==1.7.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.4
+iniconfig==2.3.0
+mccabe==0.7.0
+packaging==25.0
+pep8-naming==0.13.3
+pluggy==1.6.0
+py==1.11.0
+pycodestyle==2.9.1
+pydocstyle==6.3.0
+pyflakes==2.5.0
+pygame==2.5.2
+pytest==7.1.3
+pytest-timeout==2.1.0
+pytz==2025.2
+requests==2.31.0
+six==1.16.0
+snowballstemmer==3.0.1
+sqlparse==0.5.3
+tomli==2.3.0
+typing_extensions==4.16.0
+urllib3==2.0.2
+user-agent==0.1.10
