@@ -1,4 +1,6 @@
 import requests
+import asyncio
+import httpx
 from datetime import datetime
 from .models import Rates
 from decorators_kit import retry
